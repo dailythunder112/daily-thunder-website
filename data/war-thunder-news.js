@@ -1,8 +1,28 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-11-27T22:19:47+01:00",
-  "updated_display": "27. 11. 2026 o 22:19",
+  "updated_at": "2026-12-01T03:10:27+01:00",
+  "updated_display": "1. 12. 2026 o 03:10",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Get the T-34-85 (TPO-50) in the Dragon Tank Event!",
+      "summary": "In the 1950s, the legendary T-34-85 remained a formidable force, serving in the militaries of many nations, while designers continued to seek ways to expand its combat capabilities. In China, the time-tested…",
+      "date": "2026-11-30",
+      "date_display": "30. 11. 2026",
+      "category": "EVENT",
+      "category_key": "event",
+      "url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
+      "kind": "news"
+    },
+    {
+      "title": "Three Decals for St. Andrew’s Day!",
+      "summary": "How's it gaun, ye weans? Today Scotland celebrates St. Andrews’ Day! We’re bringing back the Scottish Saltire decal and two brand new historical Scottish decals for you to obtain to celebrate.",
+      "date": "2026-11-30",
+      "date_display": "30. 11. 2026",
+      "category": "EVENT",
+      "category_key": "event",
+      "url": "https://warthunder.com/en/news/10350-event-three-decals-for-st-andrews-day-en",
+      "kind": "news"
+    },
     {
       "title": "VN20: A Big Plus!",
       "summary": "Meet the Chinese VN20, arguably the largest and heaviest infantry fighting vehicle in the game!",
@@ -42,26 +62,6 @@ window.DT_NEWS_DATA = {
       "category_key": "event",
       "url": "https://warthunder.com/en/news/10344-event-testing-submarines-in-war-thunder-en",
       "kind": "news"
-    },
-    {
-      "title": "Pages of History (December): Operation Little Saturn",
-      "summary": "In Pages of History this month, you will find yourself at the center of events that took place in various theaters of war. From Papua New Guinea and North Africa to Changsha and Stalingrad: participate in…",
-      "date": "2026-11-25",
-      "date_display": "25. 11. 2026",
-      "category": "EVENT",
-      "category_key": "event",
-      "url": "https://warthunder.com/en/news/10343-event-pages-of-history-december-operation-little-saturn-en",
-      "kind": "news"
-    },
-    {
-      "title": "Update 2.61.0.42",
-      "summary": "DLSS Neural Rendering now uses a newer AI-model, which has better performance. The settings have been adjusted, the appearance of the final image has slightly changed.",
-      "date": "2026-11-25",
-      "date_display": "25. 11. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1924",
-      "kind": "update"
     }
   ]
 };
