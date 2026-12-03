@@ -1,8 +1,28 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-02T03:37:26+01:00",
-  "updated_display": "2. 12. 2026 o 03:37",
+  "updated_at": "2026-12-03T08:26:56+01:00",
+  "updated_display": "3. 12. 2026 o 08:26",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
+      "summary": "The main vehicle reward in the Dragon Tank event is a Chinese T-34-85, featuring flamethrowers mounted on its turret!",
+      "date": "2026-12-02",
+      "date_display": "2. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10354-development-dragon-tank-t-34-85-tpo-50-flames-en",
+      "kind": "news"
+    },
+    {
+      "title": "The 2026 Season Team Packs Are Here!",
+      "summary": "The 2026 season is coming to an end! After a season filled with excitement, intense competition, and unforgettable moments, eight teams have proven their skills and secured their place in the Grand Finals!",
+      "date": "2026-12-02",
+      "date_display": "2. 12. 2026",
+      "category": "ESPORTS",
+      "category_key": "esports",
+      "url": "https://warthunder.com/en/news/10353-shop-esports-the-2026-season-team-packs-are-here-en",
+      "kind": "news"
+    },
     {
       "title": "Work-In-Progress: Leopard A3A1",
       "summary": "Say hallo to a new early Leopard! It’s about time a new MBT joined the lineup in Rank V, and you can look forward to playing it in the next major update!",
@@ -41,26 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "EVENT",
       "category_key": "event",
       "url": "https://warthunder.com/en/news/10351-event-get-the-t-34-85-tpo-50-in-the-dragon-tank-event-en",
-      "kind": "news"
-    },
-    {
-      "title": "Three Decals for St. Andrew’s Day!",
-      "summary": "How's it gaun, ye weans? Today Scotland celebrates St. Andrews’ Day! We’re bringing back the Scottish Saltire decal and two brand new historical Scottish decals for you to obtain to celebrate.",
-      "date": "2026-11-30",
-      "date_display": "30. 11. 2026",
-      "category": "EVENT",
-      "category_key": "event",
-      "url": "https://warthunder.com/en/news/10350-event-three-decals-for-st-andrews-day-en",
-      "kind": "news"
-    },
-    {
-      "title": "VN20: A Big Plus!",
-      "summary": "Meet the Chinese VN20, arguably the largest and heaviest infantry fighting vehicle in the game!",
-      "date": "2026-11-27",
-      "date_display": "27. 11. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10346-development-vn20-a-big-plus-en",
       "kind": "news"
     }
   ]
