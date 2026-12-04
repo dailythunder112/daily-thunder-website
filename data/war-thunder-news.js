@@ -1,8 +1,48 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-04T08:57:19+01:00",
-  "updated_display": "4. 12. 2026 o 08:57",
+  "updated_at": "2026-12-04T21:53:03+01:00",
+  "updated_display": "4. 12. 2026 o 21:53",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "F-35A: Fifth Generation",
+      "summary": "Meet the first fifth-generation fighter in War Thunder, the F-35A Lightning II, one of the best combat aircraft in the world!",
+      "date": "2026-12-04",
+      "date_display": "4. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10360-development-f-35a-fifth-generation-en",
+      "kind": "news"
+    },
+    {
+      "title": "85 Years Since the Soviet Counteroffensive in the Battle of Moscow!",
+      "summary": "December 5th 1941 marked a turning point in the history of the Second World War: the advance of German forces near Moscow was halted, and the USSR launched a counteroffensive. The Red Army inflicted the first…",
+      "date": "2026-12-04",
+      "date_display": "4. 12. 2026",
+      "category": "SPECIAL",
+      "category_key": "special",
+      "url": "https://warthunder.com/en/news/10361-special-85-years-since-the-soviet-counteroffensive-in-the-battle-of-moscow-en",
+      "kind": "news"
+    },
+    {
+      "title": "Submarine Testing in Naval Enduring Confrontation!",
+      "summary": "Commanders! At your request, submarines are being dispatched to engage convoys in Naval Enduring Confrontation!",
+      "date": "2026-12-04",
+      "date_display": "4. 12. 2026",
+      "category": "EVENT",
+      "category_key": "event",
+      "url": "https://warthunder.com/en/news/10364-event-submarine-testing-in-naval-enduring-confrontation-en",
+      "kind": "news"
+    },
+    {
+      "title": "Update 2.61.0.63",
+      "summary": "A bug that caused numerous issues with the controls including input delays and no input at all has been fixed.",
+      "date": "2026-12-04",
+      "date_display": "4. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1926",
+      "kind": "update"
+    },
     {
       "title": "\"Spectre 35\" Update Trailer!",
       "summary": "Introducing the next major update trailer for War Thunder: Specter 35!",
@@ -21,46 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "MARKET",
       "category_key": "market",
       "url": "https://warthunder.com/en/news/10356-market-40-new-camouflages-now-available-in-the-wtcs-trophy-vii-en",
-      "kind": "news"
-    },
-    {
-      "title": "Improvements to Tank Ammunition Loadouts Before Battle!",
-      "summary": "Today, we’re covering improvements to the pre-battle ammunition selection process, including tips on the best shells to use, recommended shell counts, and how to distribute them across your vehicle’s ammo…",
-      "date": "2026-12-03",
-      "date_display": "3. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10357-development-improvements-to-tank-ammunition-loadouts-before-battle-en",
-      "kind": "news"
-    },
-    {
-      "title": "Pre-Order: Mirage 2000-9EAD",
-      "summary": "Today, pre-orders for the French Mirage 2000-9EAD have started!",
-      "date": "2026-12-03",
-      "date_display": "3. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10355-development-pre-order-mirage-2000-9ead-en",
-      "kind": "news"
-    },
-    {
-      "title": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
-      "summary": "The main vehicle reward in the Dragon Tank event is a Chinese T-34-85, featuring flamethrowers mounted on its turret!",
-      "date": "2026-12-02",
-      "date_display": "2. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10354-development-dragon-tank-t-34-85-tpo-50-flames-en",
-      "kind": "news"
-    },
-    {
-      "title": "The 2026 Season Team Packs Are Here!",
-      "summary": "The 2026 season is coming to an end! After a season filled with excitement, intense competition, and unforgettable moments, eight teams have proven their skills and secured their place in the Grand Finals!",
-      "date": "2026-12-02",
-      "date_display": "2. 12. 2026",
-      "category": "ESPORTS",
-      "category_key": "esports",
-      "url": "https://warthunder.com/en/news/10353-shop-esports-the-2026-season-team-packs-are-here-en",
       "kind": "news"
     }
   ]
