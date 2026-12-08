@@ -1,8 +1,38 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-08T03:03:15+01:00",
-  "updated_display": "8. 12. 2026 o 03:03",
+  "updated_at": "2026-12-08T19:31:46+01:00",
+  "updated_display": "8. 12. 2026 o 19:31",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Nuclear Escalation: Coastal Missile Systems",
+      "summary": "Today we’re welcoming a new participant to Nuclear Escalation battles: coastal anti-ship missile systems, supported by surface-to-air missile systems!",
+      "date": "2026-12-08",
+      "date_display": "8. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10373-development-nuclear-escalation-coastal-missile-systems-en",
+      "kind": "news"
+    },
+    {
+      "title": "Pre-orders: MiG-29M2 and F-4F Phantom II KWS LV WTD61",
+      "summary": "Today we’re opening pre-orders for the export-version MiG-29M2 of the Egyptian Air Force and the F-4F Phantom II KWS LV of the Luftwaffe’s WTD 61 test unit!",
+      "date": "2026-12-08",
+      "date_display": "8. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10371-development-pre-orders-mig-29m2-and-f-4f-phantom-ii-kws-lv-wtd61-en",
+      "kind": "news"
+    },
+    {
+      "title": "C1 Ariete Hitfact Mk.2: The Condottiero",
+      "summary": "This is the C1 Ariete Hitfact Mk.2, an experimental tank developed by Leonardo, featuring the Hitfact Mk.2 combat module on the chassis of the C1 Ariete tank!",
+      "date": "2026-12-08",
+      "date_display": "8. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10369-development-c1-ariete-hitfact-mk2-the-condottiero-en",
+      "kind": "news"
+    },
     {
       "title": "The War Thunder Forum Closure",
       "summary": "Today, as the online world continues to develop, the official War Thunder forums are being replaced by other, faster methods of communication.",
@@ -31,36 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10365-shop-the-vijayanta-at-a-discount-for-indian-armed-forces-flag-day-en",
-      "kind": "news"
-    },
-    {
-      "title": "F-35A: Fifth Generation",
-      "summary": "Meet the first fifth-generation fighter in War Thunder, the F-35A Lightning II, one of the best combat aircraft in the world!",
-      "date": "2026-12-04",
-      "date_display": "4. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10360-development-f-35a-fifth-generation-en",
-      "kind": "news"
-    },
-    {
-      "title": "85 Years Since the Soviet Counteroffensive in the Battle of Moscow!",
-      "summary": "December 5th 1941 marked a turning point in the history of the Second World War: the advance of German forces near Moscow was halted, and the USSR launched a counteroffensive. The Red Army inflicted the first…",
-      "date": "2026-12-04",
-      "date_display": "4. 12. 2026",
-      "category": "SPECIAL",
-      "category_key": "special",
-      "url": "https://warthunder.com/en/news/10361-special-85-years-since-the-soviet-counteroffensive-in-the-battle-of-moscow-en",
-      "kind": "news"
-    },
-    {
-      "title": "Submarine Testing in Naval Enduring Confrontation!",
-      "summary": "Commanders! At your request, submarines are being dispatched to engage convoys in Naval Enduring Confrontation!",
-      "date": "2026-12-04",
-      "date_display": "4. 12. 2026",
-      "category": "EVENT",
-      "category_key": "event",
-      "url": "https://warthunder.com/en/news/10364-event-submarine-testing-in-naval-enduring-confrontation-en",
       "kind": "news"
     }
   ]
