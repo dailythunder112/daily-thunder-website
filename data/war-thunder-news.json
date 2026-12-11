@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-10T23:50:17+01:00",
-  "updated_display": "10. 12. 2026 o 23:50",
+  "updated_at": "2026-12-11T16:10:28+01:00",
+  "updated_display": "11. 12. 2026 o 16:10",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "MMPM: Missile Payload",
+      "summary": "Today we’re taking a look at Japan’s new top-tier ATGM carrier, the MMPM, which features good missiles effective against armored vehicles and helicopters.",
+      "date": "2026-12-11",
+      "date_display": "11. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10381-development-mmpm-missile-payload-en",
+      "kind": "news"
+    },
+    {
+      "title": "Work-In-Progress: Infantry Confrontation",
+      "summary": "Soldiers! We’re actively working on another infantry game mode called Confrontation, and we will be ready to present it to you fully and in much greater detail very soon, closer to the start of the fourth…",
+      "date": "2026-12-11",
+      "date_display": "11. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10380-development-work-in-progress-infantry-confrontation-en",
+      "kind": "news"
+    },
     {
       "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
       "summary": "Today we’re taking a look at Christmas Cologne for Ground Battles, an Exhibition Center, a winter-themed test drive, and Northern Islands for Nuclear Escalation!",
@@ -41,26 +61,6 @@
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10376-shop-the-hudson-mkv-is-available-at-a-discount-to-mark-the-anniversary-of-its-first-flight-en",
-      "kind": "news"
-    },
-    {
-      "title": "Update 2.61.0.69",
-      "summary": "A bug that caused a black screen to appear in the console version of the game right after launch has been fixed.",
-      "date": "2026-12-10",
-      "date_display": "10. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1928",
-      "kind": "update"
-    },
-    {
-      "title": "Submarines in War Thunder!",
-      "summary": "In the Spectre 35 update, a new type of vehicle is coming to the game: Submarines!",
-      "date": "2026-12-09",
-      "date_display": "9. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10375-development-submarines-in-war-thunder-en",
       "kind": "news"
     }
   ]
