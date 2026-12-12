@@ -1,6 +1,6 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-11T16:10:28+01:00",
-  "updated_display": "11. 12. 2026 o 16:10",
+  "updated_at": "2026-12-12T10:37:33+01:00",
+  "updated_display": "12. 12. 2026 o 10:37",
   "source": "https://warthunder.com/en/news",
   "items": [
     {
@@ -22,6 +22,16 @@ window.DT_NEWS_DATA = {
       "category_key": "development",
       "url": "https://warthunder.com/en/news/10380-development-work-in-progress-infantry-confrontation-en",
       "kind": "news"
+    },
+    {
+      "title": "Console Update 2.61.0.69",
+      "summary": "A bug that prevented players who logged into the game between the releases of two server updates on 10th December 2026 from launching the game again has been fixed. We apologize for the inconvenience.",
+      "date": "2026-12-11",
+      "date_display": "11. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1929",
+      "kind": "update"
     },
     {
       "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
@@ -51,16 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10374-shop-the-ah-64djp-at-returns-for-the-anniversary-of-the-yah-64s-competition-win-en",
-      "kind": "news"
-    },
-    {
-      "title": "The Hudson Mk.V is Available at a Discount to Mark the Anniversary of its First Flight!",
-      "summary": "The American Lockheed Hudson made its maiden flight on December 10th 1938, and deliveries of production aircraft to Great Britain began as early as February 15th 1939. Several dozen Hudsons entered service…",
-      "date": "2026-12-10",
-      "date_display": "10. 12. 2026",
-      "category": "SHOP",
-      "category_key": "shop",
-      "url": "https://warthunder.com/en/news/10376-shop-the-hudson-mkv-is-available-at-a-discount-to-mark-the-anniversary-of-its-first-flight-en",
       "kind": "news"
     }
   ]
