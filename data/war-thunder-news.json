@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-12T10:37:33+01:00",
-  "updated_display": "12. 12. 2026 o 10:37",
+  "updated_at": "2026-12-14T15:11:50+01:00",
+  "updated_display": "14. 12. 2026 o 15:11",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "J-35: Blue Shark",
+      "summary": "The J-35 is China’s fifth-generation fighter jet and one of the featured aircraft of the Spectre 35 update!",
+      "date": "2026-12-14",
+      "date_display": "14. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10383-development-j-35-blue-shark-en",
+      "kind": "news"
+    },
+    {
+      "title": "The JH-7A Prototype is Available at a Discount to Mark the Anniversary of the JH-7’s First Flight!",
+      "summary": "The JH-7 strike aircraft made its maiden flight on December 14th 1988. It did not enter mass production, where fewer than 20 units were built in total, but work soon began on upgrading the aircraft to expand…",
+      "date": "2026-12-14",
+      "date_display": "14. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10386-shop-the-jh-7a-prototype-is-available-at-a-discount-to-mark-the-anniversary-of-the-jh-7s-first-flight-en",
+      "kind": "news"
+    },
+    {
+      "title": "Monthly Decals for December!",
+      "summary": "Hello all! We’re back with the last selection of decals for 2026. We did have a look around for Christmas-y emblems, there were several for some nations but others had almost no documented examples, but we…",
+      "date": "2026-12-14",
+      "date_display": "14. 12. 2026",
+      "category": "DECALS",
+      "category_key": "decals",
+      "url": "https://warthunder.com/en/news/10385-decals-monthly-decals-for-december-en",
+      "kind": "news"
+    },
     {
       "title": "MMPM: Missile Payload",
       "summary": "Today we’re taking a look at Japan’s new top-tier ATGM carrier, the MMPM, which features good missiles effective against armored vehicles and helicopters.",
@@ -32,36 +62,6 @@
       "category_key": "update",
       "url": "https://warthunder.com/en/game/changelog/current/1929",
       "kind": "update"
-    },
-    {
-      "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
-      "summary": "Today we’re taking a look at Christmas Cologne for Ground Battles, an Exhibition Center, a winter-themed test drive, and Northern Islands for Nuclear Escalation!",
-      "date": "2026-12-10",
-      "date_display": "10. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10379-development-new-locations-and-the-exhibition-center-in-the-spectre-35-update-en",
-      "kind": "news"
-    },
-    {
-      "title": "Pre-order: VBCI/T40",
-      "summary": "Today, pre-orders for a prototype of the VBCI Mark II IFV have started, equipped with a 40 mm cannon and fire and forget missiles!",
-      "date": "2026-12-10",
-      "date_display": "10. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10377-development-pre-order-vbcit40-en",
-      "kind": "news"
-    },
-    {
-      "title": "The AH-64DJP (AT) Returns for the Anniversary of the YAH-64’s Competition Win!",
-      "summary": "Following the cancellation of the Cheyenne project, the U.S. Army announced a competition to develop an Advanced Attack Helicopter. Two designs reached the final stage: the YAH-63 from Bell and the YAH-64…",
-      "date": "2026-12-10",
-      "date_display": "10. 12. 2026",
-      "category": "SHOP",
-      "category_key": "shop",
-      "url": "https://warthunder.com/en/news/10374-shop-the-ah-64djp-at-returns-for-the-anniversary-of-the-yah-64s-competition-win-en",
-      "kind": "news"
     }
   ]
 }
