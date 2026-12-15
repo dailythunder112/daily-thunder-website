@@ -1,8 +1,28 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-14T15:11:50+01:00",
-  "updated_display": "14. 12. 2026 o 15:11",
+  "updated_at": "2026-12-15T14:58:23+01:00",
+  "updated_display": "15. 12. 2026 o 14:58",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
+      "summary": "In 1982, Vickers introduced the GBT 155, a 155 mm howitzer system designed to be mounted on the chassis of various British tanks. While this SPG failed to attract interest from potential buyers, its…",
+      "date": "2026-12-15",
+      "date_display": "15. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10388-shop-the-vickers-gbt-155-is-available-at-a-discount-for-golden-eagles-en",
+      "kind": "news"
+    },
+    {
+      "title": "Aircraft and Helicopter Camera and Interface Improvements in the Spectre 35 Update!",
+      "summary": "Cyclic switching between aircraft and helicopter cameras can now be customized, and their interfaces have received a number of refinements. Let’s take a closer look at the changes!",
+      "date": "2026-12-14",
+      "date_display": "14. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10387-development-aircraft-and-helicopter-camera-and-interface-improvements-in-the-spectre-35-update-en",
+      "kind": "news"
+    },
     {
       "title": "J-35: Blue Shark",
       "summary": "The J-35 is China’s fifth-generation fighter jet and one of the featured aircraft of the Spectre 35 update!",
@@ -42,26 +62,6 @@ window.DT_NEWS_DATA = {
       "category_key": "development",
       "url": "https://warthunder.com/en/news/10381-development-mmpm-missile-payload-en",
       "kind": "news"
-    },
-    {
-      "title": "Work-In-Progress: Infantry Confrontation",
-      "summary": "Soldiers! We’re actively working on another infantry game mode called Confrontation, and we will be ready to present it to you fully and in much greater detail very soon, closer to the start of the fourth…",
-      "date": "2026-12-11",
-      "date_display": "11. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10380-development-work-in-progress-infantry-confrontation-en",
-      "kind": "news"
-    },
-    {
-      "title": "Console Update 2.61.0.69",
-      "summary": "A bug that prevented players who logged into the game between the releases of two server updates on 10th December 2026 from launching the game again has been fixed. We apologize for the inconvenience.",
-      "date": "2026-12-11",
-      "date_display": "11. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1929",
-      "kind": "update"
     }
   ]
 };
