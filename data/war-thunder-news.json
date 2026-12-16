@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-16T09:36:16+01:00",
-  "updated_display": "16. 12. 2026 o 09:36",
+  "updated_at": "2026-12-16T22:05:53+01:00",
+  "updated_display": "16. 12. 2026 o 22:05",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Meet the “Spectre 35” Major Update!",
+      "summary": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!",
+      "date": "2026-12-16",
+      "date_display": "16. 12. 2026",
+      "category": "NOVINKA",
+      "category_key": "news",
+      "url": "https://warthunder.com/en/news/10389-meet-the-spectre-35-major-update-en",
+      "kind": "news"
+    },
+    {
+      "title": "Vehicles, Decals, and Decorations Await You in the New Year’s Action Movie Event!",
+      "summary": "Beneath the night sky, a brilliant blossom of an explosion unfolds. Stunt performers go flying, executing rehearsed somersaults in mid-air, while the camera operator captures the stunt from the perfect angle.…",
+      "date": "2026-12-16",
+      "date_display": "16. 12. 2026",
+      "category": "EVENT",
+      "category_key": "event",
+      "url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
+      "kind": "news"
+    },
     {
       "title": "War Thunder \"Spectre 35\" - Changelog",
       "summary": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!",
@@ -12,16 +32,6 @@
       "category_key": "update",
       "url": "https://warthunder.com/en/game/changelog/current/1930",
       "kind": "update"
-    },
-    {
-      "title": "Planned Technical Works on 16.12.2026",
-      "summary": "Hey everyone, on December 16th from 08:00 GMT, the War Thunder game servers may be unavailable due to the release of the Spectre 35 major update!",
-      "date": "2026-12-15",
-      "date_display": "15. 12. 2026",
-      "category": "NOVINKA",
-      "category_key": "news",
-      "url": "https://warthunder.com/en/news/10391-planned-technical-works-on-16122026-en",
-      "kind": "news"
     },
     {
       "title": "Fair Play: December 2026",
@@ -51,16 +61,6 @@
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10388-shop-the-vickers-gbt-155-is-available-at-a-discount-for-golden-eagles-en",
-      "kind": "news"
-    },
-    {
-      "title": "Aircraft and Helicopter Camera and Interface Improvements in the Spectre 35 Update!",
-      "summary": "Cyclic switching between aircraft and helicopter cameras can now be customized, and their interfaces have received a number of refinements. Let’s take a closer look at the changes!",
-      "date": "2026-12-14",
-      "date_display": "14. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10387-development-aircraft-and-helicopter-camera-and-interface-improvements-in-the-spectre-35-update-en",
       "kind": "news"
     }
   ]
