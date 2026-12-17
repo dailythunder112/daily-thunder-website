@@ -1,8 +1,28 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-16T22:05:53+01:00",
-  "updated_display": "16. 12. 2026 o 22:05",
+  "updated_at": "2026-12-17T14:10:02+01:00",
+  "updated_display": "17. 12. 2026 o 14:10",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "The Snowman for Silver Lions!",
+      "summary": "A cheerful snowman is a true symbol of winter, just one look at him is enough to lift your spirits! But this snowman is no ordinary one, as he’s hiding one of many gifts inside. What will he bestow upon you…",
+      "date": "2026-12-17",
+      "date_display": "17. 12. 2026",
+      "category": "SPECIAL",
+      "category_key": "special",
+      "url": "https://warthunder.com/en/news/10397-special-the-snowman-for-silver-lions-en",
+      "kind": "news"
+    },
+    {
+      "title": "The In-Game Winter Sale in War Thunder!",
+      "summary": "The winter holidays are just around the corner, bringing plenty of free time! If you’re planning to spend it in War Thunder, you’ll surely find some new premium vehicles, useful consumables, and a Premium…",
+      "date": "2026-12-17",
+      "date_display": "17. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10396-shop-the-in-game-winter-sale-in-war-thunder-en",
+      "kind": "news"
+    },
     {
       "title": "Meet the “Spectre 35” Major Update!",
       "summary": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!",
@@ -41,26 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "FAIR PLAY",
       "category_key": "fair_play",
       "url": "https://warthunder.com/en/news/10393-fair-play-fair-play-december-2026-en",
-      "kind": "news"
-    },
-    {
-      "title": "A New Category of Decals: Damage Decals!",
-      "summary": "Your tank can now look as if it’s been through a real meat grinder, and come out even tougher! Meet a new type of decal called Damage Decals, these add 3D shell impact damage to your tank armor, like dents,…",
-      "date": "2026-12-15",
-      "date_display": "15. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10392-development-a-new-category-of-decals-damage-decals-en",
-      "kind": "news"
-    },
-    {
-      "title": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
-      "summary": "In 1982, Vickers introduced the GBT 155, a 155 mm howitzer system designed to be mounted on the chassis of various British tanks. While this SPG failed to attract interest from potential buyers, its…",
-      "date": "2026-12-15",
-      "date_display": "15. 12. 2026",
-      "category": "SHOP",
-      "category_key": "shop",
-      "url": "https://warthunder.com/en/news/10388-shop-the-vickers-gbt-155-is-available-at-a-discount-for-golden-eagles-en",
       "kind": "news"
     }
   ]
