@@ -1,8 +1,28 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-18T13:50:25+01:00",
-  "updated_display": "18. 12. 2026 o 13:50",
+  "updated_at": "2026-12-18T23:01:10+01:00",
+  "updated_display": "18. 12. 2026 o 23:01",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
+      "summary": "Hello everyone! We’re ready for the fourth stage of the closed beta test for War Thunder’s infantry and plan to launch it next week. Today, we’ll tell you about the new Confrontation mode and several other…",
+      "date": "2026-12-18",
+      "date_display": "18. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10400-development-infantry-in-war-thunder-testing-confrontation-in-the-fourth-phase-en",
+      "kind": "news"
+    },
+    {
+      "title": "New Year’s Action Movie: HIMAG",
+      "summary": "Today we’ll tell you about the main tank reward in the New Year’s Action Movie event. Meet the fastest tank in the game, the HIMAG!",
+      "date": "2026-12-18",
+      "date_display": "18. 12. 2026",
+      "category": "VÝVOJ",
+      "category_key": "development",
+      "url": "https://warthunder.com/en/news/10399-development-new-years-action-movie-himag-en",
+      "kind": "news"
+    },
     {
       "title": "Festive Gifts and Promotions in War Thunder!",
       "summary": "The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at…",
@@ -41,26 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10396-shop-the-in-game-winter-sale-in-war-thunder-en",
-      "kind": "news"
-    },
-    {
-      "title": "Update 2.63.0.15",
-      "summary": "A bug that caused the destruction of a submarine to not be counted as an active action when calculating battle rewards has been fixed.",
-      "date": "2026-12-17",
-      "date_display": "17. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1931",
-      "kind": "update"
-    },
-    {
-      "title": "Vehicles, Decals, and Decorations Await You in the New Year’s Action Movie Event!",
-      "summary": "Beneath the night sky, a brilliant blossom of an explosion unfolds. Stunt performers go flying, executing rehearsed somersaults in mid-air, while the camera operator captures the stunt from the perfect angle.…",
-      "date": "2026-12-16",
-      "date_display": "16. 12. 2026",
-      "category": "EVENT",
-      "category_key": "event",
-      "url": "https://warthunder.com/en/news/10395-event-vehicles-decals-and-decorations-await-you-in-the-new-years-action-movie-event-en",
       "kind": "news"
     }
   ]
