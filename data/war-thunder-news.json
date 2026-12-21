@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-18T23:01:10+01:00",
-  "updated_display": "18. 12. 2026 o 23:01",
+  "updated_at": "2026-12-21T16:28:33+01:00",
+  "updated_display": "21. 12. 2026 o 16:28",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Winter Holiday Deals Are Here with War Thunder on PlayStation and Microsoft Store!",
+      "summary": "The festive season has arrived, and with it comes a wave of discounts! We're excited to share that the Holiday Sale is officially underway for War Thunder across PlayStation and the Microsoft Store. For a…",
+      "date": "2026-12-21",
+      "date_display": "21. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10401-shop-winter-holiday-deals-are-here-with-war-thunder-on-playstation-and-microsoft-store-en",
+      "kind": "news"
+    },
     {
       "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
       "summary": "Hello everyone! We’re ready for the fourth stage of the closed beta test for War Thunder’s infantry and plan to launch it next week. Today, we’ll tell you about the new Confrontation mode and several other…",
@@ -51,16 +61,6 @@
       "category": "SPECIAL",
       "category_key": "special",
       "url": "https://warthunder.com/en/news/10397-special-the-snowman-for-silver-lions-en",
-      "kind": "news"
-    },
-    {
-      "title": "The In-Game Winter Sale in War Thunder!",
-      "summary": "The winter holidays are just around the corner, bringing plenty of free time! If you’re planning to spend it in War Thunder, you’ll surely find some new premium vehicles, useful consumables, and a Premium…",
-      "date": "2026-12-17",
-      "date_display": "17. 12. 2026",
-      "category": "SHOP",
-      "category_key": "shop",
-      "url": "https://warthunder.com/en/news/10396-shop-the-in-game-winter-sale-in-war-thunder-en",
       "kind": "news"
     }
   ]
