@@ -1,8 +1,18 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-21T16:28:33+01:00",
-  "updated_display": "21. 12. 2026 o 16:28",
+  "updated_at": "2026-12-23T00:09:44+01:00",
+  "updated_display": "23. 12. 2026 o 00:09",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Update 2.63.0.32",
+      "summary": "When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.",
+      "date": "2026-12-22",
+      "date_display": "22. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1933",
+      "kind": "update"
+    },
     {
       "title": "Winter Holiday Deals Are Here with War Thunder on PlayStation and Microsoft Store!",
       "summary": "The festive season has arrived, and with it comes a wave of discounts! We're excited to share that the Holiday Sale is officially underway for War Thunder across PlayStation and the Microsoft Store. For a…",
@@ -52,16 +62,6 @@ window.DT_NEWS_DATA = {
       "category_key": "update",
       "url": "https://warthunder.com/en/game/changelog/current/1932",
       "kind": "update"
-    },
-    {
-      "title": "The Snowman for Silver Lions!",
-      "summary": "A cheerful snowman is a true symbol of winter, just one look at him is enough to lift your spirits! But this snowman is no ordinary one, as he’s hiding one of many gifts inside. What will he bestow upon you…",
-      "date": "2026-12-17",
-      "date_display": "17. 12. 2026",
-      "category": "SPECIAL",
-      "category_key": "special",
-      "url": "https://warthunder.com/en/news/10397-special-the-snowman-for-silver-lions-en",
-      "kind": "news"
     }
   ]
 };
