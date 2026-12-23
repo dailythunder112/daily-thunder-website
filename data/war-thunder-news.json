@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-23T14:52:25+01:00",
-  "updated_display": "23. 12. 2026 o 14:52",
+  "updated_at": "2026-12-23T23:59:24+01:00",
+  "updated_display": "23. 12. 2026 o 23:59",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
+      "summary": "The F-35, Su-35S and J-35 are quite a sight as they climb through a snowstorm! Why not give the stars of the Spectre 35 major update a fresh coat of paint for the New Year?",
+      "date": "2026-12-23",
+      "date_display": "23. 12. 2026",
+      "category": "MARKET",
+      "category_key": "market",
+      "url": "https://warthunder.com/en/news/10404-market-40-new-user-created-camouflages-in-the-spectre-35-trophy-en",
+      "kind": "news"
+    },
     {
       "title": "The Winter Sale in the Gaijin Store!",
       "summary": "With the winter holidays upon us, now is the perfect time to visit the Gaijin Store and check out packs featuring fantastic vehicles at equally fantastic discounts! Take a look at the sales waiting for you…",
@@ -51,16 +61,6 @@
       "category": "VÝVOJ",
       "category_key": "development",
       "url": "https://warthunder.com/en/news/10400-development-infantry-in-war-thunder-testing-confrontation-in-the-fourth-phase-en",
-      "kind": "news"
-    },
-    {
-      "title": "New Year’s Action Movie: HIMAG",
-      "summary": "Today we’ll tell you about the main tank reward in the New Year’s Action Movie event. Meet the fastest tank in the game, the HIMAG!",
-      "date": "2026-12-18",
-      "date_display": "18. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10399-development-new-years-action-movie-himag-en",
       "kind": "news"
     }
   ]
