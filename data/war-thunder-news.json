@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-23T00:09:44+01:00",
-  "updated_display": "23. 12. 2026 o 00:09",
+  "updated_at": "2026-12-23T14:52:25+01:00",
+  "updated_display": "23. 12. 2026 o 14:52",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "The Winter Sale in the Gaijin Store!",
+      "summary": "With the winter holidays upon us, now is the perfect time to visit the Gaijin Store and check out packs featuring fantastic vehicles at equally fantastic discounts! Take a look at the sales waiting for you…",
+      "date": "2026-12-23",
+      "date_display": "23. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10403-shop-the-winter-sale-in-the-gaijin-store-en",
+      "kind": "news"
+    },
+    {
+      "title": "Trade Your Tracks for Skis in the New Year’s Aerosledge Event!",
+      "summary": "❄ What has four skis, an aircraft engine and a machine gun on the roof? This New Year, take the controls of the NKL-26, one of World War II’s most unusual combat vehicles! ❄",
+      "date": "2026-12-23",
+      "date_display": "23. 12. 2026",
+      "category": "EVENT",
+      "category_key": "event",
+      "url": "https://warthunder.com/en/news/10405-special-trade-your-tracks-for-skis-in-the-new-years-aerosledge-event-en",
+      "kind": "news"
+    },
     {
       "title": "Update 2.63.0.32",
       "summary": "When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.",
@@ -42,26 +62,6 @@
       "category_key": "development",
       "url": "https://warthunder.com/en/news/10399-development-new-years-action-movie-himag-en",
       "kind": "news"
-    },
-    {
-      "title": "Festive Gifts and Promotions in War Thunder!",
-      "summary": "The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at…",
-      "date": "2026-12-18",
-      "date_display": "18. 12. 2026",
-      "category": "SPECIAL",
-      "category_key": "special",
-      "url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en",
-      "kind": "news"
-    },
-    {
-      "title": "Update 2.63.0.21",
-      "summary": "The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3.",
-      "date": "2026-12-18",
-      "date_display": "18. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1932",
-      "kind": "update"
     }
   ]
 }
