@@ -1,8 +1,38 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-23T23:59:24+01:00",
-  "updated_display": "23. 12. 2026 o 23:59",
+  "updated_at": "2026-12-24T14:56:34+01:00",
+  "updated_display": "24. 12. 2026 o 14:56",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "The Holiday Box for Golden Eagles!",
+      "summary": "As per tradition, the Holiday Box is waiting for you in the in-game Item Shop, available for purchase with Golden Eagles!",
+      "date": "2026-12-24",
+      "date_display": "24. 12. 2026",
+      "category": "SHOP",
+      "category_key": "shop",
+      "url": "https://warthunder.com/en/news/10406-shop-the-holiday-box-for-golden-eagles-en",
+      "kind": "news"
+    },
+    {
+      "title": "Happy Holidays, Merry Christmas and a Happy New Year!",
+      "summary": "With Christmas just around the corner and 2026 drawing to a close, we’d like to take a moment to look back on another eventful year in War Thunder!",
+      "date": "2026-12-24",
+      "date_display": "24. 12. 2026",
+      "category": "NOVINKA",
+      "category_key": "news",
+      "url": "https://warthunder.com/en/news/10407-happy-holidays-merry-christmas-and-a-happy-new-year-en",
+      "kind": "news"
+    },
+    {
+      "title": "Update 2.63.0.42",
+      "summary": "A bug that could occasionally cause an aircraft to display a different weapon preset from the one selected when opening the secondary weapons menu in the hangar has been fixed.",
+      "date": "2026-12-24",
+      "date_display": "24. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1934",
+      "kind": "update"
+    },
     {
       "title": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
       "summary": "The F-35, Su-35S and J-35 are quite a sight as they climb through a snowstorm! Why not give the stars of the Spectre 35 major update a fresh coat of paint for the New Year?",
@@ -31,36 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "EVENT",
       "category_key": "event",
       "url": "https://warthunder.com/en/news/10405-special-trade-your-tracks-for-skis-in-the-new-years-aerosledge-event-en",
-      "kind": "news"
-    },
-    {
-      "title": "Update 2.63.0.32",
-      "summary": "When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.",
-      "date": "2026-12-22",
-      "date_display": "22. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1933",
-      "kind": "update"
-    },
-    {
-      "title": "Winter Holiday Deals Are Here with War Thunder on PlayStation and Microsoft Store!",
-      "summary": "The festive season has arrived, and with it comes a wave of discounts! We're excited to share that the Holiday Sale is officially underway for War Thunder across PlayStation and the Microsoft Store. For a…",
-      "date": "2026-12-21",
-      "date_display": "21. 12. 2026",
-      "category": "SHOP",
-      "category_key": "shop",
-      "url": "https://warthunder.com/en/news/10401-shop-winter-holiday-deals-are-here-with-war-thunder-on-playstation-and-microsoft-store-en",
-      "kind": "news"
-    },
-    {
-      "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
-      "summary": "Hello everyone! We’re ready for the fourth stage of the closed beta test for War Thunder’s infantry and plan to launch it next week. Today, we’ll tell you about the new Confrontation mode and several other…",
-      "date": "2026-12-18",
-      "date_display": "18. 12. 2026",
-      "category": "VÝVOJ",
-      "category_key": "development",
-      "url": "https://warthunder.com/en/news/10400-development-infantry-in-war-thunder-testing-confrontation-in-the-fourth-phase-en",
       "kind": "news"
     }
   ]
