@@ -1,8 +1,18 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-24T14:56:34+01:00",
-  "updated_display": "24. 12. 2026 o 14:56",
+  "updated_at": "2026-12-25T14:51:49+01:00",
+  "updated_display": "25. 12. 2026 o 14:51",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Update 2.63.0.47",
+      "summary": "The range at which pilots can detect ground vehicles has been increased. Detection range now depends less on the size of the target, allowing pilots to spot short-range SAM systems on the front line before…",
+      "date": "2026-12-25",
+      "date_display": "25. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1935",
+      "kind": "update"
+    },
     {
       "title": "The Holiday Box for Golden Eagles!",
       "summary": "As per tradition, the Holiday Box is waiting for you in the in-game Item Shop, available for purchase with Golden Eagles!",
@@ -51,16 +61,6 @@ window.DT_NEWS_DATA = {
       "category": "SHOP",
       "category_key": "shop",
       "url": "https://warthunder.com/en/news/10403-shop-the-winter-sale-in-the-gaijin-store-en",
-      "kind": "news"
-    },
-    {
-      "title": "Trade Your Tracks for Skis in the New Year’s Aerosledge Event!",
-      "summary": "❄ What has four skis, an aircraft engine and a machine gun on the roof? This New Year, take the controls of the NKL-26, one of World War II’s most unusual combat vehicles! ❄",
-      "date": "2026-12-23",
-      "date_display": "23. 12. 2026",
-      "category": "EVENT",
-      "category_key": "event",
-      "url": "https://warthunder.com/en/news/10405-special-trade-your-tracks-for-skis-in-the-new-years-aerosledge-event-en",
       "kind": "news"
     }
   ]
