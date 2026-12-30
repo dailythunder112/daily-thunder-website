@@ -1,8 +1,18 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-29T20:59:51+01:00",
-  "updated_display": "29. 12. 2026 o 20:59",
+  "updated_at": "2026-12-30T20:35:17+01:00",
+  "updated_display": "30. 12. 2026 o 20:35",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Get a Festive Loading Screen!",
+      "summary": "The New Year is just around the corner, and Santa’s getting ready for one last flight! His sleigh has passed rigorous inspections, and the last bunch of presents are securely strapped in. He has one more stop…",
+      "date": "2026-12-30",
+      "date_display": "30. 12. 2026",
+      "category": "NOVINKA",
+      "category_key": "news",
+      "url": "https://warthunder.com/en/news/10408-get-a-festive-loading-screen-en",
+      "kind": "news"
+    },
     {
       "title": "Update 2.63.0.50",
       "summary": "P-47 (all variants except the N) — the yaw stability has been slightly increased.",
@@ -52,16 +62,6 @@ window.DT_NEWS_DATA = {
       "category_key": "update",
       "url": "https://warthunder.com/en/game/changelog/current/1934",
       "kind": "update"
-    },
-    {
-      "title": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
-      "summary": "The F-35, Su-35S and J-35 are quite a sight as they climb through a snowstorm! Why not give the stars of the Spectre 35 major update a fresh coat of paint for the New Year?",
-      "date": "2026-12-23",
-      "date_display": "23. 12. 2026",
-      "category": "MARKET",
-      "category_key": "market",
-      "url": "https://warthunder.com/en/news/10404-market-40-new-user-created-camouflages-in-the-spectre-35-trophy-en",
-      "kind": "news"
     }
   ]
 };
