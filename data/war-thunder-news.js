@@ -1,8 +1,18 @@
 window.DT_NEWS_DATA = {
-  "updated_at": "2026-12-30T20:35:17+01:00",
-  "updated_display": "30. 12. 2026 o 20:35",
+  "updated_at": "2026-12-31T20:53:00+01:00",
+  "updated_display": "31. 12. 2026 o 20:53",
   "source": "https://warthunder.com/en/news",
   "items": [
+    {
+      "title": "Update 2.63.0.54",
+      "summary": "J-35 — the PL-15 air-to-air missile has been added to the aircraft’s loadout. Up to six of these missiles can be carried in the internal weapons bays.",
+      "date": "2026-12-31",
+      "date_display": "31. 12. 2026",
+      "category": "UPDATE",
+      "category_key": "update",
+      "url": "https://warthunder.com/en/game/changelog/current/1937",
+      "kind": "update"
+    },
     {
       "title": "Get a Festive Loading Screen!",
       "summary": "The New Year is just around the corner, and Santa’s getting ready for one last flight! His sleigh has passed rigorous inspections, and the last bunch of presents are securely strapped in. He has one more stop…",
@@ -52,16 +62,6 @@ window.DT_NEWS_DATA = {
       "category_key": "news",
       "url": "https://warthunder.com/en/news/10407-happy-holidays-merry-christmas-and-a-happy-new-year-en",
       "kind": "news"
-    },
-    {
-      "title": "Update 2.63.0.42",
-      "summary": "A bug that could occasionally cause an aircraft to display a different weapon preset from the one selected when opening the secondary weapons menu in the hangar has been fixed.",
-      "date": "2026-12-24",
-      "date_display": "24. 12. 2026",
-      "category": "UPDATE",
-      "category_key": "update",
-      "url": "https://warthunder.com/en/game/changelog/current/1934",
-      "kind": "update"
     }
   ]
 };
